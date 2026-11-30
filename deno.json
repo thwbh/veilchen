@@ -17,8 +17,8 @@
   "unstable": ["fmt-component"],
   "imports": {
     "chart.js": "npm:chart.js@^4.6.2",
-    "daisyui": "npm:daisyui@^5.8.2",
-    "daisyui/theme": "npm:daisyui@^5.8.2/theme"
+    "daisyui": "npm:daisyui@^5.8.3",
+    "daisyui/theme": "npm:daisyui@^5.8.3/theme"
   },
   "nodeModulesDir": "auto"
 }
